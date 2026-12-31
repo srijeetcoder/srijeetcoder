@@ -44,12 +44,6 @@ There's a book on the shelf for each language I write. And the cat sleeps throug
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## Proof
-
-- **Studio1 Buildathon 2026** — MindTrack AI, Rank 2 (91/100), Top 30, finale pitch at RERF Barrackpore
-- **NPTEL Elite** — Programming Through Problem Solving in C (IIT Kharagpur), Computer Organization and Architecture (IIT Madras)
-- **GDG on Campus** — Core Tech Team, Techno Main Salt Lake
-- Semester 1 CGPA **9.03** · Semester 2 CGPA **8.34**
 
 <div align="center">
 
