@@ -1,23 +1,61 @@
-# 💫 About Me:
-I'm currently learning
+<div align="center">
 
+<img src="./pixel-room.svg" alt="Srijeet's animated pixel room" width="900" />
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/srijeet.chatterjee.391) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_srijeet._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/SrijeetChatterjee) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:srijeetchatterjee2008@gmail.com) 
+# Hi, I'm Srijeet Chatterjee
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Vagrant](https://img.shields.io/badge/vagrant-%231563FF.svg?style=for-the-badge&logo=vagrant&logoColor=white)
-# 📊 GitHub Stats:
-<img width="514" height="220" alt="image" src="https://github.com/user-attachments/assets/92c73660-ea0b-4f54-95a2-9d422e52215a" />
+**B.Tech CSE @ Techno Main Salt Lake, Kolkata · Builder of AI that runs on your own machine**
 
+I build local-first AI software, hackathon products, and tools that keep improving themselves.
+No API key required is my favourite feature.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=srijeetcoder&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[![Instagram](https://img.shields.io/badge/Instagram-%40_.srijeet_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_.srijeet_)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-csrijeet--coding-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/csrijeet-coding)
+[![Email](https://img.shields.io/badge/Email-srijeetchatterjee2008%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srijeetchatterjee2008@gmail.com)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=srijeetcoder&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## The tiny room
+
+The window shows the Kolkata sky. The monitor scrolls what I'm building.
+There's a book on the shelf for each language I write. And the cat sleeps through all of it.
+
+## Currently building
+
+| Project | What it is |
+|---|---|
+| **[Zeus AI](https://github.com/srijeetcoder/zeus.ai)** | Secure desktop AI conductor. Give it a task, it uses multiple models to build, test and keep improving — and works without keys with my own trained AI. |
+| **[Odin](https://github.com/srijeetcoder/odin.build)** | Custom-AI-builder CLI for hackathons. Topic in, local AI out — fine-tuned automatically, runs on a weak laptop. |
+| **[MindTrack AI](https://mindtrackai.cc.cd)** | Adaptive tutoring from past mistakes. Studio1 Buildathon 2026 — Rank 2, 91/100, Top 30. |
+| **[abhi.fx](https://abhifx.cc.cd)** | Video-editor portfolio for my brother. Full quality, no compromises. |
+
+## Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Proof
+
+- **Studio1 Buildathon 2026** — MindTrack AI, Rank 2 (91/100), Top 30, finale pitch at RERF Barrackpore
+- **NPTEL Elite** — Programming Through Problem Solving in C (IIT Kharagpur), Computer Organization and Architecture (IIT Madras)
+- **GDG on Campus** — Core Tech Team, Techno Main Salt Lake
+- Semester 1 CGPA **9.03** · Semester 2 CGPA **8.34**
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=srijeetcoder&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=srijeetcoder&layout=compact&theme=tokyonight&hide_border=true)
+
+**Building in public. Training in the cloud. Cat asleep.**
+
+</div>
